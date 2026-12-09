@@ -141,3 +141,4 @@ jobs:
 
 ## Notes
 - The base is the official .NET SDK image; only build-time tools are added.
+- In VS Code, use the `/new-sdk-version` prompt to prepare and validate a new exact SDK version locally.
