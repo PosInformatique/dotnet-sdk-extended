@@ -30,11 +30,12 @@ Image registry:
   - [10.0.302](https://github.com/PosInformatique/dotnet-sdk-extended/pkgs/container/dotnet-sdk-extended/)
   - [10.0.400](https://github.com/PosInformatique/dotnet-sdk-extended/pkgs/container/dotnet-sdk-extended/)
   - [10.0.404](https://github.com/PosInformatique/dotnet-sdk-extended/pkgs/container/dotnet-sdk-extended/)
+  - [10.0.405](https://github.com/PosInformatique/dotnet-sdk-extended/pkgs/container/dotnet-sdk-extended/)
 
 ## Tool versions
 - 7-zip: 23.01
-- Node.js: 24.19.0 (LTS)
-- npm: 11.17.0
+- Node.js: 24.24.0 (LTS)
+- npm: 11.21.3
 - sqlcmd: 1.5.0
 - tar: 1.35
 - wim: 1.14.4-1.1build2
@@ -141,3 +142,4 @@ jobs:
 
 ## Notes
 - The base is the official .NET SDK image; only build-time tools are added.
+- In VS Code, use the `/new-sdk-version` prompt to prepare and validate a new exact SDK version locally.
